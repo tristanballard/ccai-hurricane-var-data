@@ -1,0 +1,6 @@
+*
+!.gitignore
+!data/
+!data/FNV3_2024_09_23T12_00_paired.csv
+!data/sf_homes_by_county.csv
+!data/counties_fl_ga_sc_nc.geojson
